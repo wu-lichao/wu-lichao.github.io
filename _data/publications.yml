@@ -54,6 +54,12 @@
   link: https://cic.iacr.org/p/2/4/22/pdf
   authors: Guilherme Perin, Sengim Karayalçin, Lichao Wu, and Stjepan Picek
 - year: 2026
+  date: "2026-10"
+  venue: arxiv
+  title: 'SEEK: Agentic Knowledge Graph Retrieval for Secure Code Generation'
+  link: https://arxiv.org/abs/2610.14968
+  authors: Varun Gadey, Markus Tohn, Lichao Wu, Ahmad-Reza Sadeghi, Alexandra Dmitrienko
+- year: 2026
   date: "2026-08"
   venue: arxiv
   title: 'NeuronFuzz: Safety Neuron Guided Fuzzing for LLM Safety Evaluation'
