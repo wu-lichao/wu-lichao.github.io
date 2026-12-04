@@ -1,4 +1,16 @@
 - year: 2026
+  date: "2026-11"
+  venue: USENIX Security
+  title: 'NeuronFuzz: Safety Neuron Guided Fuzzing for LLM Safety Evaluation'
+  link: https://arxiv.org/abs/2608.26222
+  authors: Zhiyuan Xu, Muhammad Firhard Roslan, Joseph Gardiner, Sana Belguith, Lichao Wu
+- year: 2026
+  date: "2026-11"
+  venue: USENIX Security
+  title: 'From Verdict to Diagnosis: Attributable Security Review of Pull Requests'
+  link: https://arxiv.org/abs/2608.25730
+  authors: Zhuo Chen, Boyang Wang, Xiyue Zhang, Xiaoyun Xu, Ahmad-Reza Sadeghi, Stjepan Picek, Lichao Wu
+- year: 2026
   date: "2026-09"
   venue: NDSS
   title: 'Fast Inference, Faster Leakage: Datastore Extraction from Speculative Decoding in LLMs'
@@ -59,12 +71,6 @@
   title: 'SEEK: Agentic Knowledge Graph Retrieval for Secure Code Generation'
   link: https://arxiv.org/abs/2610.14968
   authors: Varun Gadey, Markus Tohn, Lichao Wu, Ahmad-Reza Sadeghi, Alexandra Dmitrienko
-- year: 2026
-  date: "2026-08"
-  venue: arxiv
-  title: 'From Verdict to Diagnosis: Attributable Security Review of Pull Requests'
-  link: https://arxiv.org/abs/2608.25730
-  authors: Zhuo Chen, Boyang Wang, Xiyue Zhang, Xiaoyun Xu, Ahmad-Reza Sadeghi, Stjepan Picek, Lichao Wu
 - year: 2026
   date: "2026-08"
   venue: arxiv
