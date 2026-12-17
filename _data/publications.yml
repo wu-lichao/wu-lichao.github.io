@@ -1,4 +1,10 @@
 - year: 2026
+  date: "2026-12"
+  venue: ICLR
+  title: 'Large Language Lobotomy: Jailbreaking Mixture-of-Experts via Expert Silencing'
+  link: https://arxiv.org/abs/2602.08741v1
+  authors: Jona te Lintelo, Lichao Wu, and Stjepan Picek
+- year: 2026
   date: "2026-11"
   venue: USENIX Security
   title: 'NeuronFuzz: Safety Neuron Guided Fuzzing for LLM Safety Evaluation'
@@ -102,12 +108,6 @@
     Masks'
   link: https://arxiv.org/abs/2604.27818
   authors: Jona te Lintelo, Lichao Wu, Marina Krček, Sengim Karayalçin, Stjepan Picek
-- year: 2026
-  date: "2026-02"
-  venue: arxiv
-  title: 'Large Language Lobotomy: Jailbreaking Mixture-of-Experts via Expert Silencing'
-  link: https://arxiv.org/abs/2602.08741v1
-  authors: Jona te Lintelo, Lichao Wu, and Stjepan Picek
 - year: 2025
   date: "2025-12"
   venue: USENIX Security
